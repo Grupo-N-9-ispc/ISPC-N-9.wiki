@@ -2,9 +2,11 @@
 
 ##  Organización inicial del equipo
 
-El grupo se organizó a través de un chat grupal de WhatsApp, donde coordinamos los primeros pasos del proyecto. Decidimos enfocarnos en un proyecto web que centralice la oferta educativa del Valle de Punilla.
+El grupo se organizó a través de un chat grupal de WhatsApp, donde coordinamos una reunión por meet para comenzar con los primeros pasos del proyecto. Decidimos enfocarnos en un proyecto web que centralice la oferta educativa del Valle de Punilla.
 
 Creamos una organización en GitHub y luego un repositorio grupal para trabajar. Se creó un tablero Kanban en GitHub Projects y se distribuyeron las primeras tareas.
+
+Cabe aclarar que todas las tareas las realizamos mediante meet, colaborando entre todos, aportando ideas y aprendiendo a utilizar la plataforma a medida que íbamos realizando la consigna.
 
 ---
 
